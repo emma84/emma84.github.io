@@ -1,0 +1,33 @@
+# Emmanuel Olmedo
+
+> Java Backend Developer building reliable Spring Boot services
+
+I build and maintain Java backend services for enterprise products in telecom, government, and energy. Over 6+ years I've worked mainly with Java, Spring Boot, microservices, and REST APIs, taking features from analysis to production.
+
+Recently I worked on the promotions and notifications backend for a digital wallet product used by around 3 million users, and on a government collections system that lets people pay taxes and services online. I'm comfortable in integration-heavy, regulated environments, and I use Claude (AI) daily to support development, debugging, and technical analysis.
+
+## Experience
+
+- Java Backend Developer, GlobalLogic (Feb 2022 - Present)
+- Java Developer, Kolektor S.A. (Apr 2021 - Feb 2022)
+- Junior Java Developer, ESolutions (Jul 2020 - Apr 2021)
+- Java Full Stack Developer, Indra (Aug 2019 - Jul 2020)
+
+## Projects
+
+- [ApiRest-Kiosco](https://github.com/emma84/ApiRest-Kiosco): REST API for kiosk sales management built with Spring Boot, covering core backend operations and data persistence.
+- [ligaAndalgalense](https://github.com/emma84/ligaAndalgalense): Spring Boot REST API for a football league app, exposing teams, fixtures and standings backed by JPA/MySQL.
+
+## Stack
+
+Java, Spring Boot, Hibernate, Oracle, MySQL, Jenkins, Git, Claude
+
+## Links
+
+- English: https://emma84.github.io/
+- Español: https://emma84.github.io/es/
+- Email: eolmedo@gmail.com
+- LinkedIn: https://linkedin.com/in/emmanuel-olmedo
+- GitHub: https://github.com/emma84
+- Download CV (en): https://emma84.github.io/cv-emmanuel-olmedo-en.pdf
+- Download CV (es): https://emma84.github.io/cv-emmanuel-olmedo-es.pdf
